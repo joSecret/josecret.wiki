@@ -1,6 +1,6 @@
-`/**`
- `* Implements hook_preprocess_page().`
- `*/`
+`/**
+  * Implements hook_preprocess_page().
+  */`
 `function hook_preprocess_page(&$variables) {`
   `// Message example`
     `\Drupal::messenger()->addMessage('Say something else');`
